@@ -1,0 +1,449 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data:;form-action 'none';connect-src 'none'"><title>Mailer · 客户工作台演示</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iLjkiPjxzdG9wIHN0b3AtY29sb3I9IiM5Mjg0ZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0ZTNhZjciLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHBhdGggZD0iTTMgMTAuNVEzIDcgNi40IDguNkwyMCAxNiAzNC4xIDYuM1EzNyA0LjUgMzcgOFYyOC43UTM3IDMwLjkgMzUgMzJMMjcgMzZWMjBMMTkuNyAyNS40IDEyLjYgMjEuMlYzNUw0LjkgMzAuN1EzIDI5LjYgMyAyNy43WiIgZmlsbD0idXJsKCNhKSIvPgo8cGF0aCBkPSJNMjcgMjBMMzcgOFYyOC43UTM3IDMwLjkgMzUgMzJMMjcgMzZaTTMgMTBMMTIuNiAyMS4yVjM1TDQuOSAzMC43UTMgMjkuNiAzIDI3LjdaIiBmaWxsPSIjNGIzZWUyIi8+PHBhdGggZD0iTTIwIDE2TDM0LjEgNi4zUTM3IDQuNSAzNyA4TDI3IDIwIDE5LjcgMjUuNFoiIGZpbGw9IiM3NDY5ZmYiLz48L3N2Zz4K"><style>*{box-sizing:border-box}html{--fg:#18203a;--sub:#667087;--bg:#f6f7fb;--rule:#e6e9f1;--ac:#5948db;--side:228px;color:var(--fg);background:var(--bg);font:16px/1.55 Inter,'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}body,h1,h2,h3,h4,p,ul,dl,dd{margin:0}button,input,select,textarea{color:inherit;font:inherit;font-size:.9rem}button{background:transparent;border:0;padding:0;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible,tr:focus-visible{outline:3px solid #b0a5ff;outline-offset:2px}button:active{transform:translateY(1px)}button:disabled{opacity:.42;cursor:default}svg{vertical-align:middle;flex-shrink:0}a,.link{color:var(--ac);text-decoration:none;font-weight:550}.link:hover{text-decoration:underline}h1,h2,h3,h4{font-weight:650;letter-spacing:-.02em;line-height:1.4}h1{font-size:1.73rem}h2{font-size:1.07rem}h3{font-size:1rem}p{font-size:.9rem;color:var(--sub)}b,strong{font-weight:640}small,.smalltext{font-size:.81rem;color:var(--sub)}input,select,textarea{background:white;border:1px solid #dce0eb;border-radius:8px;max-width:100%;padding:9px 12px;min-width:0;line-height:1.5}textarea{resize:vertical}select{appearance:none;padding-right:33px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16' fill='none' stroke='%23636b79' stroke-width='1.7'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E") right 10px center no-repeat}input:focus,select:focus,textarea:focus{outline:2px solid #c4baff;border-color:#8275ee}
+aside{position:fixed;left:0;top:0;bottom:0;z-index:7;display:flex;flex-direction:column;width:var(--side);background:white;border-right:1px solid var(--rule);overflow-y:auto;padding:0 15px 16px}
+.brand,.tenant,.profile,.crumb,.actions,.btn,.icon,.head,.sec,.company,.inline,.dhead,.dfoot,.tabs,.tools,.metric>span,.split,.line,.namebox,.stats,.legend,.guide,.statPair,.run,.banner,.entry,.notice,header,nav button{display:flex;align-items:center}
+.brand{height:74px;gap:8px;min-height:74px;padding:0 6px}.brand svg{width:32px}.brand b{font-size:1.48rem;letter-spacing:-.05em;color:#161a30;font-weight:750}.brand span{font-size:.72rem;margin:7px 0 0 -2px;color:var(--sub);white-space:nowrap}
+.tenant{border:1px solid var(--rule);border-radius:10px;padding:11px 10px;margin:8px 0 6px;gap:9px;text-align:left;min-width:0}.tenant strong,.profile strong{display:block;font-size:.89rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tenant span,.profile span{min-width:0}.tenant small,.profile small{display:block;font-size:.76rem}.tenant>svg:last-child{margin-left:auto}.profile{border-top:1px solid var(--rule);gap:11px;padding:17px 6px 0;margin-top:14px}.avatar{border-radius:50%;width:34px;height:34px;display:grid;place-items:center;background:#e7e5fe;color:#503cc8;font-size:.82rem;font-weight:650;flex:none}
+nav{padding-bottom:14px}nav small{display:block;padding:23px 12px 8px;letter-spacing:.06em;font-size:.73rem;font-weight:550;color:#7f889e}nav button,.tail>button{display:flex;align-items:center;gap:12px;border-radius:8px;padding:11px 13px;margin:3px 0;color:#505971;font-weight:500;text-align:left;width:100%}nav button:hover,.tail>button:hover,.icon:hover{background:#f6f7fb;color:var(--fg)}nav .sel{color:var(--ac);font-weight:650;background:#efedff}em{font-style:normal;margin-left:auto;display:inline-block;font-size:.76rem;min-width:21px;text-align:center;background:#edebff;color:#5141ca;padding:1px 6px;border-radius:6px}nav .sel em{background:#fff}.tail{margin-top:auto}
+.workspace{margin-left:var(--side);min-width:0}header{border-bottom:1px solid var(--rule);min-height:65px;padding:10px clamp(20px,2.6vw,48px);background:white;justify-content:space-between;gap:8px}.crumb{gap:10px;font-size:.87rem;font-weight:550;white-space:nowrap}.crumb>span{display:flex;align-items:center;gap:13px}.crumb i{font-style:normal;color:var(--sub);font-weight:400}.crumb svg{color:var(--sub)}.crumb .icon{display:none}
+.actions,.inline,.tools,.legend{gap:10px;flex-wrap:wrap}.tools{padding:0 22px 16px}.tools input{flex:1 1 178px}.tools select{padding-top:8px;padding-bottom:8px}.btn,.icon{justify-content:center;gap:8px;border-radius:8px;transition:background .17s,color .17s,border-color .17s;line-height:1.45;white-space:nowrap}.btn{border:1px solid #dce0eb;padding:9px 15px;background:#fff;box-shadow:0 1px 2px #14244805;font-weight:550;font-size:.87rem}.btn:hover{border-color:#b1abc9;background:#fbfbfe}.primary{background:var(--ac);color:white;border-color:var(--ac);box-shadow:0 2px 5px #5845cc20}.primary:hover{background:#4737ca;border-color:#4737ca}.compact{padding:6px 10px;font-size:.83rem}.soft{color:#4939ba;background:#f2f1ff;border-color:#ece9fc;box-shadow:none}.danger{color:#ab3838}.icon{width:33px;height:33px;color:#5e6680}.icon[data-do=bell]{position:relative}.hasNotice .icon[data-do=bell]:after{content:"";position:absolute;top:5px;right:6px;width:6px;height:6px;background:var(--ac);border-radius:50%;border:1px solid white}
+main{padding:26px clamp(20px,2.6vw,48px) 45px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:1630px;margin:auto}.head,.sec,.split,.dhead{justify-content:space-between;gap:13px}.head p{margin-top:5px}.head h1{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.head .actions{flex-shrink:0}.tag{display:inline-flex;align-items:center;white-space:nowrap;letter-spacing:0;font-size:.779rem;line-height:1.55;padding:3px 9px;border-radius:6px;background:#f0f2f6;color:#5d657b;font-weight:550;vertical-align:middle}.green{background:#e6f7f1;color:#08795e}.orange{background:#fff3dc;color:#995309}.purple{background:#f0edff;color:#5143c9}.blue{background:#e8f2ff;color:#2560a1}.red{background:#ffebeb;color:#ad3838}.dot{width:7px;height:7px;display:inline-block;vertical-align:middle;background:currentColor;border-radius:50%;margin-right:7px}
+.card{min-width:0;background:#fff;border-radius:14px;border:1px solid var(--rule);box-shadow:0 2px 4px #18275403;overflow:hidden}.sec{padding:19px 22px 16px}.sec h2{display:flex;align-items:center;gap:9px}.body{padding:0 22px 21px}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.metric{position:relative;text-align:left;padding:17px 19px 16px;transition:border .2s}.metric:hover{border-color:var(--accent)}.metric>span{gap:9px;color:#535f76;font-size:.9rem;font-weight:550}.metric>span svg{color:var(--accent)}.metric strong{display:block;font-size:clamp(1.72rem,2.24vw,2.5rem);letter-spacing:-.025em;line-height:1.4;margin:6px 0 1px}.metric small{display:block;line-height:1.5}.spark{width:36%;max-width:112px;position:absolute;top:38%;right:7%;overflow:visible}.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);gap:20px}.half{grid-template-columns:repeat(2,minmax(0,1fr))}
+.banner{position:relative;overflow:hidden;isolation:isolate;justify-content:space-between;background:linear-gradient(110deg,#f0efff,#ecedff 65%,#e6eaff);border:1px solid #e1dffc;border-radius:13px;gap:16px;padding:17px 24px}.banner h2{font-size:1.06rem;color:#312779}.banner p{font-size:.85rem;color:#5a5d86;margin-top:4px}.banner .btn{flex:none}.air{position:absolute;z-index:-1;right:12%;height:116%;width:34%;bottom:-8%;pointer-events:none}.banner>div{max-width:58%}.line{justify-content:space-between;gap:16px;margin:14px 0}.line>div{min-width:0}.muted{color:var(--sub)}.bold{font-weight:650}.big{font-weight:660;font-size:1.7rem;line-height:1.35;letter-spacing:-.03em}.interval{background:#f3f4f9;border-radius:8px;padding:3px;display:flex}.interval button{font-size:.78rem;color:var(--sub);line-height:1.6;white-space:nowrap;padding:3px 9px;border-radius:5px}.interval .sel{background:white;color:#4035ad;box-shadow:0 1px 4px #0d163314;font-weight:570}
+.legend{gap:17px;margin-bottom:8px;font-size:.8rem;color:#535e75}.legend i{display:inline-block;margin-right:6px;width:10px;height:3px;border-radius:3px;vertical-align:middle}
+.chart{position:relative;margin:24px 6px 33px 36px;height:180px;cursor:crosshair}.chart>svg{width:100%;height:100%;overflow:visible}.yt,.xt{position:absolute;pointer-events:none;font-size:.73rem;color:#758099}.yt{right:calc(100% + 10px);transform:translateY(50%)}.xt{top:calc(100% + 8px);transform:translateX(-50%)}.xt.end{transform:translateX(-76%)}.tip{position:absolute;background:#1b2340;color:white;border-radius:8px;padding:8px 12px;pointer-events:none;z-index:3;font-size:.78rem;white-space:nowrap;top:0;box-shadow:0 5px 18px #13244225}
+.progress{height:7px;background:#eceff6;border-radius:8px;overflow:hidden}.progress i{height:100%;display:block;border-radius:8px;background:var(--bar,#6657ed)}.barrow{margin:0 0 19px}.barrow .split{margin-bottom:7px;font-size:.86rem}.barrow:last-child{margin:0}.barrow small{font-size:.84rem}.note{background:#f6f7fb;padding:13px 15px;border-radius:10px;font-size:.858rem;color:#505c75;line-height:1.75;overflow-wrap:anywhere}.note b{color:var(--fg)}.note.ok{color:#08755c;background:#e7f8f1}.account{padding:15px;background:#f8f9fd;border:1px solid var(--rule);border-radius:10px}.statPair{gap:24px;margin:1px 0 16px}.statPair div{flex:1}.statPair div+div{border-left:1px solid var(--rule);padding-left:24px}
+.scrolly{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left;font-size:.875rem}th{background:#f9fafd;font-size:.81rem;color:#627089;font-weight:540;padding:11px 14px;border-top:1px solid #eff0f6}td{padding:14px;border-top:1px solid #eef0f5}td:first-child,th:first-child{padding-left:22px}td:last-child,th:last-child{padding-right:22px;text-align:right}tr[data-do]{cursor:pointer}tr[data-do]:hover{background:#f9f9ff}td small,.company small{display:block}.company{gap:11px;text-align:left}.company strong{display:block;font-size:.9rem}.clip{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:clamp(168px,25vw,440px)}.log{white-space:normal;min-width:180px;overflow-wrap:anywhere}.pager{border-top:1px solid var(--rule);padding:12px 22px}.tabs{overflow-x:auto;gap:22px;border-bottom:1px solid var(--rule);padding:0 22px;margin-bottom:14px}.tabs button{padding:14px 1px 13px;white-space:nowrap;border-bottom:2px solid transparent;color:var(--sub)}.tabs button.sel{color:var(--ac);border-color:var(--ac);font-weight:600}.tabs em{margin-left:6px}
+.empty{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--sub);padding:40px 18px;font-size:.9rem}.entry{padding:16px 0;gap:15px;border-top:1px solid var(--rule);justify-content:space-between;font-size:.9rem;text-align:left;width:100%;overflow-wrap:anywhere}.entry>div:first-child{flex:1}.entry>div{min-width:0}.entry:first-child{border-top:0}.entry small{display:block;margin-top:4px}.entry:hover:is(button){color:var(--ac)}.entry .actions{justify-content:flex-end}.copy{white-space:pre-wrap;line-height:1.75;font-size:.91rem;overflow-wrap:anywhere}.vstack{display:grid;gap:15px;min-width:0}.vstack>*{min-width:0}
+dialog{position:fixed;max-height:100dvh;max-width:100vw;inset:0 0 0 auto;outline:none;border:0;border-radius:17px 0 0 17px;margin:0;padding:0;width:min(515px,100vw);height:100dvh;color:inherit;box-shadow:-15px 0 60px #161c3620}dialog[open]{animation:enter .18s ease-out}dialog::backdrop{background:rgba(19,25,52,.32);backdrop-filter:blur(2px)}dialog.small{margin:auto;inset:0;width:min(445px,92vw);height:auto;max-height:90dvh;border-radius:16px}dialog.wide{width:min(680px,100vw)}dialog form{height:100%;max-height:inherit;display:flex;flex-direction:column}body.frozen{overflow:hidden}.dhead,.dfoot{padding:17px 25px;border-bottom:1px solid var(--rule)}.dhead h2{font-size:1.16rem}.dfoot{border:0;border-top:1px solid var(--rule);justify-content:flex-end;flex-wrap:wrap;gap:10px;padding-bottom:max(19px,env(safe-area-inset-bottom))}.inside{padding:22px 25px 26px;display:flex;flex-direction:column;gap:18px;overflow-y:auto;overscroll-behavior:contain}.inside>*{flex-shrink:0}.field{display:flex;flex-direction:column;gap:6px}.field span{font-size:.855rem;font-weight:560}.fields{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.field input,.field select{width:100%}dl>div{display:flex;justify-content:space-between;gap:16px;font-size:.88rem;padding:8px 0;align-items:flex-start}dt{color:var(--sub);flex:none}dd{text-align:right;overflow-wrap:anywhere;font-weight:530}.inside .msg{padding:17px;border:1px solid var(--rule);border-radius:11px;background:white}.msg .copy{color:#303955;margin-top:13px}.msg small{line-height:1.65}#problem{color:#b12132}#problem:empty{display:none}#toast{position:fixed;bottom:28px;max-width:92vw;left:50%;transform:translateX(-50%);background:#171e35;border-radius:9px;color:white;box-shadow:0 5px 15px #14244222;padding:12px 20px;font-size:.92rem;z-index:30}#toast.err{background:#88272f}.guide{background:#272357;color:white;justify-content:space-between;gap:12px;padding:15px 18px;border-radius:12px;font-size:.9rem}.guide .icon{color:#e3e1ff}.guide .icon:hover{color:#312974}.guide .actions{white-space:nowrap;flex:none}.guide b{color:#c1bdff;margin-right:13px}.guide .link{color:white}.guide .btn{color:#312974}.footnote{text-align:center;font-size:.79rem;color:#757f93}
+@keyframes enter{from{opacity:0;transform:translateX(17px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:1230px){html{--side:204px}.brand span{display:none}.metric{padding:15px}.grid{gap:15px}.metrics{gap:12px}.air{width:30%;right:14%}.metric small{font-size:.75rem}.spark{width:32%;top:41%}.grid:not(.half){grid-template-columns:minmax(0,1.5fr) minmax(284px,1fr)}}
+@media(max-width:1060px){html{--side:0px}aside{transform:translateX(-102%);width:240px;transition:transform .2s}.menu aside{transform:none}.menu .veil{background:#08143559;position:fixed;inset:0;z-index:6}.crumb .icon{display:flex}.brand span{display:block}.crumb>span{gap:8px}header{padding:9px 17px}.head h1{font-size:1.55rem}}
+@media(max-width:824px){main{gap:14px;padding:20px 16px 35px}.metrics{grid-template-columns:1fr 1fr}.grid,.grid:not(.half){grid-template-columns:minmax(0,1fr)}.metric small{font-size:.8rem}.guide{flex-wrap:wrap}.air{display:none}.banner>div{max-width:none}.spark{width:33%;top:35%}.head{align-items:flex-start;flex-direction:column}.head h1{gap:9px}.head .actions{flex-wrap:wrap}.crumb i,.crumb span>svg{display:none}.banner{padding:16px 18px}.sec{padding:16px}.body{padding:0 16px 16px}.tabs{padding:0 16px;gap:14px}.tools{padding:0 16px 15px}.chart{height:155px}.entry .actions{flex-wrap:wrap}.crumb{gap:4px}.tools input{flex-basis:100px}.head .actions{flex-shrink:1}.grid.half{gap:14px}}
+@media(max-width:560px){.crumb>span{font-weight:700}.crumb{font-size:.88rem}.crumb span span{display:none}header{padding:8px 10px;min-height:55px}header .actions{gap:6px}header .btn{padding:6px 8px;font-size:.8rem}header .tag{font-size:.7rem;padding:4px 6px}header .btn svg{display:none}main{padding:16px 12px 28px}.head h1{font-size:1.35rem}.head p{font-size:.82rem}.metrics{gap:10px}.metric{padding:12px}.metric strong{font-size:1.56rem}.metric small{font-size:.73rem}.metric>span{font-size:.79rem}.spark{max-width:51px}.btn{padding:8px 11px;font-size:.84rem}.compact{padding:6px 9px;font-size:.8rem}.banner{align-items:flex-start;gap:10px;padding:14px;flex-direction:column}.banner h2{font-size:.97rem}.banner p{font-size:.8rem}.banner .btn{align-self:stretch}.sec{padding:15px 14px 13px}.sec h2{font-size:1rem}.sec .link{font-size:.82rem}.inside,.dfoot,.dhead{padding:16px}.fields{gap:11px}.field span{font-size:.82rem}.line{flex-wrap:wrap}.guide .actions{gap:8px}.entry{align-items:flex-start;flex-wrap:wrap}.entry>div:first-child{min-width:135px}.scrolly{scrollbar-width:thin}.thin th,.thin td{display:none}.thin th:first-child,.thin td:first-child,.thin th:last-child,.thin td:last-child{display:table-cell;padding:11px}.thin .company{gap:7px}.thin .company strong{font-size:.79rem}.company small{font-size:.76rem}.thin .company svg{width:28px}.statPair{gap:12px}.statPair div+div{padding-left:12px}dl>div{gap:9px}.tools select{max-width:100%}.chart{margin-left:32px}.tag{font-size:.74rem}dialog:not(.small){border-radius:0}.tabs button{font-size:.84rem}#toast{width:max-content}}
+@media print{aside,header,.actions,.btn,.guide,.tail,.footnote button,dialog,#toast,.icon,.link,.pager,.tools,.tabs,.veil{display:none!important}.workspace{margin:0}main{display:block;padding:0}.card,.head{margin:0 0 16px;break-inside:avoid}.grid{display:block}.metrics{grid-template-columns:repeat(4,1fr);margin:15px 0}.metric{padding:10px}.spark{display:none}html,body{background:white;font-size:13px}*{print-color-adjust:exact}.scrolly{overflow:visible}table{white-space:normal;font-size:.8rem}th,td{padding:6px!important}.thin td,.thin th{display:table-cell!important}.clip{max-width:19em}.statPair{gap:12px}h1{font-size:19px}.entry{break-inside:avoid}}
+
+.board{display:grid;grid-auto-columns:minmax(242px,1fr);grid-auto-flow:column;overflow:auto;gap:12px;padding:6px 18px 20px}.lane{background:#f5f7fb;padding:10px;border-radius:11px;min-width:0}.lane>button{background:white;padding:14px;border-radius:10px;display:block;width:100%;text-align:left;border:1px solid var(--rule);margin-top:11px;overflow-wrap:anywhere}.lane>button:hover{border-color:var(--ac)}.lane p{font-size:.82rem;margin:10px 0}.lane>button>small{font-size:.76rem;color:var(--ac)}
+
+
+aside{scrollbar-width:thin;scrollbar-color:#dedfeb transparent}.tail .ghost{border:none;box-shadow:none;justify-content:flex-start}.tenant{flex-shrink:0}
+@media(max-height:780px){aside{padding-bottom:10px}.brand{height:61px;min-height:61px}.tenant{margin:5px 0 2px;padding:8px}nav small{padding-top:15px;padding-bottom:4px}nav button,.tail>button{padding:9px 12px;margin:2px 0}.profile{margin-top:7px;padding-top:10px}nav{padding-bottom:5px}}
+@media(max-width:560px){.crumb>span{max-width:24vw;overflow:hidden;text-overflow:ellipsis}header .actions{flex-wrap:nowrap}.crumb{overflow:hidden}header{gap:4px}.crumb>span{display:block}.guide .link{font-size:.8rem}header .btn{font-size:.76rem}header .icon{width:26px}.head h1{font-size:1.28rem}}
+</style></head><body><div id="root"></div><dialog id="dialog" aria-labelledby="dtitle"></dialog><div id="toast" role="status" hidden></div><noscript>请使用支持 JavaScript 的浏览器打开。Please enable JavaScript.</noscript><script>'use strict';
+(()=>{
+'use strict';
+const add=(xs)=>xs.reduce((a,b)=>a+b,0);
+const num=x=>Number(x).toLocaleString("en-US");
+const usd=x=>'$'+num(x);
+const pad=x=>String(x).padStart(2,'0');
+const plans={
+ pilot:{name:['月度试点','One-month pilot'],amount:6000,goal:1000,limit:2000},
+ quarter:{name:['季度合作','Quarterly plan'],amount:9000,goal:3000,limit:15000}
+};
+const rates=[400,150,50,30];
+const shiftDay=(d,n)=>new Date(Date.parse(d+'T00:00:00Z')+86400000*n).toISOString().slice(0,10);
+const truth=(a,s)=>{if(!a)throw new Error(s||'操作未通过校验 / Invalid operation')};
+function clean(a,n=80,optional=false){
+ truth(typeof a==='string'&&a.length<=n&&!/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(a),'内容超长或格式错误 / Invalid input');
+ const s=a.trim();truth(optional||s.length,'请填写必填内容 / Required field');return s
+}
+const checkDate=s=>{truth(typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&shiftDay(s,0)===s,'日期无效 / Invalid date');return s};
+const stats=p=>{
+ const all=p.batches.filter(b=>b.state==='done');
+ const n=k=>add(all.map(b=>b[k]));
+ const sent=n('sent'),del=n('del'),opp=p.leads.length;
+ return {companies:n('size'),sent,del,failed:n('failed'),unknown:sent-del-n('failed'),replies:n('replies'),opp,
+ pending:p.leads.filter(l=>l.stage===0).length,meet:p.leads.filter(l=>l.meeting).length,worked:p.leads.filter(l=>l.owner).length,blocked:p.excluded.length}
+};
+function fee(p){
+ const billed=new Map();
+ for(const l of p.leads)if(l.verified&&l.proof&&Number.isInteger(l.tier)&&rates[l.tier]){
+  const k=l.co.toLowerCase().trim();if(!billed.has(k)||billed.get(k).tier>l.tier)billed.set(k,l)
+ }
+ const rows=p.plan==='quarter'?[...billed.values()]:[],gross=add(rows.map(l=>rates[l.tier]));
+ return {rows,gross,net:Math.min(p.cap,gross),due:plans[p.plan].amount+Math.min(p.cap,gross)-p.paid};
+}
+function baseProject(id,company,title,plan,start,end,owner,cap){
+ return {id,company,title,plan,start,end,owner,cap,phase:'draft',paid:0,executive:'',market:'',batches:[],leads:[],excluded:[],tickets:[],team:['林夏','陈宇'],accepted:false,ledger:[],sample:false,approvals:[],audience:[],created:start}
+}
+function clientChange(p,a,role='client'){
+ truth(['client','admin','staff'].includes(role),'无修改权限 / Read only');
+ truth(['active','paused','review'].includes(p.phase),'项目当前不可修改 / Project is locked');
+ const l=p.leads.find(s=>s.id===a.id);
+ switch(a.type){
+ case 'take':
+  truth(l&&l.stage<2&&p.team.includes(a.who),'请选负责人或刷新 / Select owner or refresh');
+  l.stage=1;l.owner=a.who;l.note=clean(a.note||'',280,true);break;
+ case 'note':
+  truth(l&&l.owner&&l.stage!==3);l.note=clean(a.note,280);break;
+ case 'meeting':
+  truth(l&&l.stage===1&&l.owner);
+  truth(/^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d$/.test(a.when),'请选择时间 / Select time');
+  truth(checkDate(a.when.slice(0,10))>=p.start);l.stage=2;l.meeting=a.when.replace('T',' ');l.note=clean(a.note||'',280,true);break;
+ case 'close':
+  truth(l&&l.stage!==3);l.stage=3;l.note=clean(a.note,280);break;
+ case 'reopen':
+  truth(l&&l.stage===3);l.stage=l.meeting?2:l.owner?1:0;break;
+ case 'exclude':
+  truth(p.audience.some(rec=>rec.id===a.id)&&!p.leads.some(lead=>lead.id===a.id)&&p.phase!=='review');
+  if(p.excluded.includes(a.id))p.excluded=p.excluded.filter(id=>id!==a.id);else p.excluded.push(a.id);break;
+ case 'approve':case 'return':{
+  const b=p.batches.find(b=>b.id===a.id);truth(p.phase==='active'&&b&&b.state==='pending','内容已变更 / Refresh');
+  b.state=a.type==='approve'?'approved':'returned';b.comment=clean(a.comment||'',300,a.type==='approve');
+  p.approvals.unshift({id:b.id,at:new Date().toISOString(),state:b.state,comment:b.comment,subject:b.subject,copy:b.copy});break;
+ }
+ case 'ticket':
+  truth(p.tickets.length<200);p.tickets.unshift({id:p.tickets.length+1,body:clean(a.body,360),status:'open',response:'',at:new Date().toISOString()});break;
+ case 'accept':
+  truth(p.phase==='review'&&!p.accepted&&!p.tickets.some(t=>t.status==='open')&&!stats(p).pending);
+  p.phase='closed';p.accepted=true;break;
+ default: throw new Error('不支持此操作 / Unknown action')
+ }
+ return p
+}
+
+
+;
+const fixtures={"daily":[[12,23,35,33,52,32,41,60,36,31,44,56,47,69,49,68,56,76],[23,42,66,55,84,47,76,98,62,54,94,125,75,109,84,132,105,159],[0,1,2,1,3,2,4,5,3,4,6,8,5,9,5,10,7,11],[0,0,1,0,1,1,1,1,0,1,1,2,1,2,2,2,3,4]],"leads":[{"id":1,"co":"Arcwell Automation","name":"Evan Parker","role":"渠道总监","city":"芝加哥","country":"美国","kind":"渠道合作","reply":"下周能安排 30 分钟演示吗？我们也想了解芝加哥本地的售后支持。","next":"确认演示时间和本地售后范围","date":"01/18","stage":0,"owner":"","meeting":"","note":""},{"id":2,"co":"Summit Motion","name":"Amelia Ross","role":"采购经理","city":"多伦多","country":"加拿大","kind":"产品询价","reply":"想了解首批 20 台的渠道价格，以及交付到多伦多的周期。","next":"确认首批数量与交付周期","date":"01/18","stage":0,"owner":"","meeting":"","note":""},{"id":3,"co":"Vela Systems","name":"Noah Blake","role":"技术负责人","city":"奥斯汀","country":"美国","kind":"技术评估","reply":"可以发一份 API 文档吗？我们想确认能否对接现有仓储系统。","next":"提供接口兼容性清单","date":"01/18","stage":0,"owner":"","meeting":"","note":""},{"id":4,"co":"Forge Robotics","name":"Mia Foster","role":"业务拓展总监","city":"底特律","country":"美国","kind":"渠道合作","reply":"我们在密歇根州有 3 家服务中心，希望聊聊区域代理政策。","next":"整理区域代理政策","date":"01/18","stage":0,"owner":"","meeting":"","note":""},{"id":5,"co":"Kite Industrial","name":"Liam Hall","role":"运营总监","city":"温哥华","country":"加拿大","kind":"预约演示","reply":"拣选场景很符合我们的需求。可以看看现场运行视频吗？","next":"准备仓储场景演示","date":"01/17","stage":0,"owner":"","meeting":"","note":""},{"id":6,"co":"Northline Labs","name":"Emma Reed","role":"项目经理","city":"西雅图","country":"美国","kind":"技术评估","reply":"机器人可以适配低温仓库吗？最低工作温度是多少？","next":"确认最低工作温度","date":"01/17","stage":1,"owner":"陈宇","meeting":"","note":""},{"id":7,"co":"Onyx Logistics","name":"Ivy Brooks","role":"采购主管","city":"丹佛","country":"美国","kind":"产品询价","reply":"已收到目录，请补充批量采购的维护费用。","next":"核算维护方案","date":"01/17","stage":1,"owner":"林夏","meeting":"","note":""},{"id":8,"co":"Harbor Dynamics","name":"Eric Stone","role":"渠道经理","city":"波士顿","country":"美国","kind":"渠道合作","reply":"我们愿意引荐两家物流客户，可以先发合作介绍吗？","next":"准备渠道介绍","date":"01/16","stage":1,"owner":"陈宇","meeting":"","note":""},{"id":9,"co":"Ridgeworks","name":"Olivia Tran","role":"技术总监","city":"凤凰城","country":"美国","kind":"技术评估","reply":"需要评估窄巷道作业的最小转弯半径。","next":"提交测试参数","date":"01/16","stage":1,"owner":"林夏","meeting":"","note":""},{"id":10,"co":"Axel Handling","name":"Oliver Leung","role":"销售总监","city":"多伦多","country":"加拿大","kind":"渠道合作","reply":"我们有兴趣共同开拓安大略市场，想先看样机政策。","next":"确认样机借测条件","date":"01/15","stage":1,"owner":"陈宇","meeting":"","note":""},{"id":11,"co":"Lumet Motion","name":"Max Bell","role":"采购经理","city":"洛杉矶","country":"美国","kind":"产品询价","reply":"能否按两套配置给我们做个成本对比？","next":"补充配置对比","date":"01/15","stage":1,"owner":"林夏","meeting":"","note":""},{"id":12,"co":"Gridlane","name":"Ella Gray","role":"技术经理","city":"芝加哥","country":"美国","kind":"技术评估","reply":"想确认新系统的安全传感器规格。","next":"补充传感器清单","date":"01/14","stage":1,"owner":"陈宇","meeting":"","note":""},{"id":13,"co":"Novaline","name":"Daniel Link","role":"运营经理","city":"迈阿密","country":"美国","kind":"预约演示","reply":"团队下周可以参加线上演示，能给几个时段吗？","next":"协调演示时间","date":"01/14","stage":1,"owner":"林夏","meeting":"","note":""},{"id":14,"co":"Orbis Supply","name":"Ava Fox","role":"渠道经理","city":"西雅图","country":"美国","kind":"渠道合作","reply":"时间已确认，届时我们的售后经理也会加入。","next":"讨论合作覆盖范围","date":"01/13","stage":2,"owner":"陈宇","meeting":"2027-01-19 10:00","note":""},{"id":15,"co":"Granite Fleet","name":"Kevin Lane","role":"运营总监","city":"亚特兰大","country":"美国","kind":"预约演示","reply":"会议邀请已收到，希望重点演示多机调度。","next":"演示多机协同","date":"01/12","stage":2,"owner":"林夏","meeting":"2027-01-19 11:00","note":""},{"id":16,"co":"Flowdeck","name":"Lucas Li","role":"运营总监","city":"温哥华","country":"加拿大","kind":"预约演示","reply":"时间没问题，我们物流团队会一同参加。","next":"演示动态避障","date":"01/12","stage":2,"owner":"陈宇","meeting":"2027-01-20 10:00","note":""},{"id":17,"co":"Azura Mech","name":"Eli Chang","role":"采购经理","city":"旧金山","country":"美国","kind":"产品询价","reply":"下周按约好的时间沟通试点预算。","next":"核对试点预算","date":"01/11","stage":2,"owner":"林夏","meeting":"2027-01-20 11:00","note":""},{"id":18,"co":"Vector Bay","name":"Leo Miller","role":"渠道总监","city":"纽约","country":"美国","kind":"渠道合作","reply":"同事已经接受会议，想聊聊美国东部业务。","next":"确认区域授权","date":"01/10","stage":2,"owner":"陈宇","meeting":"2027-01-21 10:00","note":""},{"id":19,"co":"Everton Tech","name":"Anna Grant","role":"研发主管","city":"波特兰","country":"美国","kind":"技术评估","reply":"好的，请准备一份系统架构图供会上讨论。","next":"展示系统架构","date":"01/08","stage":2,"owner":"林夏","meeting":"2027-01-21 11:00","note":""},{"id":20,"co":"Cobalt Transit","name":"Maya Grant","role":"采购总监","city":"丹佛","country":"美国","kind":"预约演示","reply":"样机收到了，周会上我们会交流试用反馈。","next":"收集试用反馈","date":"01/07","stage":2,"owner":"陈宇","meeting":"2027-01-22 10:00","note":""},{"id":21,"co":"Terralink","name":"James Wright","role":"技术经理","city":"蒙特利尔","country":"加拿大","kind":"技术评估","reply":"请按确认的时间做一次接口联调演示。","next":"准备联调环境","date":"01/06","stage":2,"owner":"林夏","meeting":"2027-01-22 11:00","note":""},{"id":22,"co":"Helio Industrial","name":"Kevin Bell","role":"项目经理","city":"纽约","country":"美国","kind":"产品询价","reply":"谢谢方案。本季度预算已经冻结，之后有需要再联系。","next":"预算暂缓","date":"01/05","stage":3,"owner":"陈宇","meeting":"","note":""},{"id":23,"co":"Axis Forge","name":"Mila Ford","role":"运营经理","city":"西雅图","country":"美国","kind":"渠道合作","reply":"我们已签署其他独家代理合同，暂不考虑合作。","next":"已签其他代理","date":"01/03","stage":3,"owner":"林夏","meeting":"","note":""}]};
+const msgs=[
+["Can we schedule a 30-minute demo next week? We’d also like to understand on-site support in Chicago.","Confirm demo availability and service coverage."],
+["Could you quote our first 20 units and share the lead time to Toronto?","Confirm quantity and lead time."],
+["Could you send API docs? We need to connect to our warehouse system.","Share a compatibility checklist."],
+["We operate three service centers in Michigan. Let’s talk about distribution rights.","Review regional terms."],
+["Picking looks like a fit. Can we see an on-site video?","Share a warehouse demo."],
+["How cold can the units operate in a freezer warehouse?","Confirm minimum ambient temperature."],
+["Got the catalog. What would a service plan cost across our fleet?","Estimate maintenance cost."],
+["We could introduce two logistics operators. Is a partnership overview available?","Prepare the partner deck."],
+["What is the minimum turn radius in a narrow aisle?","Send test specifications."],
+["We cover Ontario. Do you provide demo units to partners?","Confirm loan terms."],
+["Could you compare the costs of two configurations?","Provide cost comparison."],
+["Do you have sensor specifications?","Share safety specifications."],
+["Our team is available for a demo next week. Could you send some options?","Propose a demo slot."],
+["Confirmed. Our service manager will join us.","Discuss coverage."],
+["We accepted the invite. Please include multi-robot scheduling.","Show multi-robot scheduling."],
+["That time works for our logistics team.","Show obstacle avoidance."],
+["Let’s review the pilot budget in our meeting.","Review budget."],
+["Our team has accepted. We want to discuss the East Coast market.","Review territory."],
+["Great, please bring the system diagram.","Prepare the architecture map."],
+["We received the unit. Let’s review the trial during the call.","Collect field feedback."],
+["Please schedule a live integration test for our meeting.","Prepare integration test."],
+["Thanks. Our budget is on hold. We’ll get in touch later.","Budget on hold."],
+["We have signed an exclusive distribution contract elsewhere.","Another supplier chosen."]];
+const locations={'芝加哥':'Chicago','多伦多':'Toronto','奥斯汀':'Austin','底特律':'Detroit','温哥华':'Vancouver','西雅图':'Seattle','丹佛':'Denver','波士顿':'Boston','凤凰城':'Phoenix','洛杉矶':'Los Angeles','迈阿密':'Miami','亚特兰大':'Atlanta','旧金山':'San Francisco','纽约':'New York','波特兰':'Portland','蒙特利尔':'Montreal','达拉斯':'Dallas','圣迭戈':'San Diego','卡尔加里':'Calgary','渥太华':'Ottawa','波特兰市':'Portland'};
+const titles={'渠道总监':'Channel Director','采购经理':'Purchasing Manager','技术负责人':'Technical Lead','业务拓展总监':'BD Director','运营总监':'Operations Director','项目经理':'Project Manager','采购主管':'Head of Procurement','渠道经理':'Channel Manager','技术总监':'Technical Director','销售总监':'Sales Director','技术经理':'Engineering Manager','运营经理':'Operations Manager','研发主管':'R&D Lead','工程经理':'Engineering Manager'};
+function sample(){
+ const p=baseProject('ML-2701','星澜机器人','北美渠道拓展','pilot','2027-01-01','2027-01-30','Lin','0');
+ Object.assign(p,{phase:'active',sample:true,cap:0,paid:6000,executive:'Avery Li',market:'美国与加拿大 · 仓储自动化及区域经销商',ledger:[{ref:'DEMO-0101',date:'2027-01-01',amount:6000,kind:'payment'}]});
+ p.leads=fixtures.leads.map((l,i)=>({...l,orig:msgs[i][0],advice:msgs[i][1],day:'2027-'+l.date.replace('/','-'),tier:l.stage===2?0:i===7?2:1,verified:true,proof:'RX-'+pad(i+1),batch:+l.date.slice(-2)}));
+ const [unique,delivery,replies]=fixtures.daily;
+ p.batches=delivery.map((del,i)=>{let delta=[1,2,3,2,4,2,4,4,3,3,4,6,4,5,4,6,5,8][i];return {id:i+1,day:'2027-01-'+pad(i+1),size:unique[i],sent:del+delta,del,failed:Math.floor(delta*.7),replies:replies[i],state:'done',subject:i%2?'Local service for warehouse robots':'Robotics distribution in North America',copy:'Hi there,\n\nWe are looking for partners who install and service warehouse robots. Would you be open to a 30-minute technical demo to review navigation, integration, and local support?\n\nBest,\nStellane Robotics',ref:'DEMO-B'+pad(i+1)}});
+ p.batches.push({id:19,day:'2027-01-19',size:60,sent:0,del:0,failed:0,replies:0,state:'pending',subject:'A warehouse robotics pilot for your local network',copy:'Hi there,\n\nYour work in warehouse automation caught our eye. We’re opening a small pilot for North American distributors, with remote training and local service support. Would a short demo of our picking workflow be useful?\n\nAvery · Stellane Robotics'});
+ const roots='Alder Aero Alta Aspen Beacon Birch Bloom Bluebrook Brook Cedar Clearway Coral Crown Delta Ember Field Finch Flint Gale Glen Greenway Haven Iron Juniper Keystone Linden Luma Maple Meadow Moss Nova Oak Ocean Orbit Peak Pine Prism Quartz Raven River Silver Spruce Stone Swift Timber Trail Vale Westhaven Willow Zenith'.split(' ');
+ const verticals='Automation|Robotics|Warehousing|Motion|Solutions|Systems|Integrators|Logistics|Material Handling|Conveyors|Industrial|Supply|Equipment|Distribution|Mechatronics|Controls|Machines|Dynamics|Storage|Engineering'.split('|');
+ const cities=['芝加哥','多伦多','达拉斯','温哥华','西雅图','卡尔加里','圣迭戈','纽约','渥太华','丹佛'];
+ const days=p.batches.filter(b=>b.state==='done').flatMap(b=>Array(b.size-p.leads.filter(l=>l.batch===b.id).length).fill(b.id)).reverse();
+ p.audience=Array.from({length:820},(_,i)=>{
+ const l=p.leads[i],city=l?.city||cities[i%cities.length];const co=l?.co||roots[i%roots.length]+' '+verticals[(i*7+Math.floor(i/roots.length))%verticals.length];
+ return {id:i+1,co,city,country:l?.country||(['多伦多','温哥华','卡尔加里','渥太华'].includes(city)?'加拿大':'美国'),role:l?.role||['渠道总监','运营经理','工程经理'][i%3],email:'business@'+co.toLowerCase().replace(/[^a-z]/g,'')+'.example',batch:l?.batch||days[i-23],match:i%3}
+ });
+ return p
+}
+
+
+;
+const $=s=>document.querySelector(s),root=$('#root'),dlg=$('#dialog');
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const lineIcons={"chart":"M4 3v17h17M8 15l4-5 3 3 6-8","grid":"M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z","play":"M7 4.4Q7 3.6 8 4l12 7.4q1 .6 0 1.2L8 20q-1 .4-1-.4Z","pause":"M8 5v14M16 5v14","refresh":"M3 11a9 9 0 1 1 2.8 7.4M3 4v7h7","check":"m4 12 5 5L20 6","mail":"M5 5h14q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM3 7l8 6q1 .7 2 0l8-6","building":"M2 21h20M5 21V5q0-2 2-2h7q2 0 2 2v16M16 9h3q2 0 2 2v10M8.5 7h.5M12 7h.5M8.5 11h.5M12 11h.5M9 21v-5h3v5","user":"M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21c0-8 16-8 16 0","globe":"M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM3 12h18M12 3q-8 9 0 18 8-9 0-18Z","search":"M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5","calendar":"M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7.5 3v4M16.5 3v4M3 10h18M8 14h1m3 0h1m3 0h.3M8 17h1m3 0h1","clock":"M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 7v5l3 2","send":"M20 3 3 10q-1 .4 0 1l7 3 3 7q.6 1 1 0l7-17q.5-1.5-1-1ZM10 14 20.5 3.5","bot":"M5 7h14q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V9q0-2 2-2ZM12 7V3h-2M8 12v2m8-2v2M1 12v3m22-3v3","spark":"M10 4Q11 12 18 13 11 14 10 22 9 14 2 13 9 12 10 4ZM19 2v6M16 5h6","sliders":"M4 7h4m4 0h8M4 17h10m4 0h2M12 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM18 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z","eye":"M2 12Q12-3 22 12 12 27 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z","list":"M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5","inbox":"M3 14l3-10h12l3 10v5q0 1-1 1H4q-1 0-1-1v-5Zm0 0h5l1.5 2h5l1.5-2h5","chevron":"m6 9 6 6 6-6","right":"m9 6 6 6-6 6","copy":"M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2ZM15 5q0-2-2-2H5q-2 0-2 2v8q0 2 2 2","checkCircle":"M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-13 0 2.7 2.7L16 9","columns":"M4 3h16q1 0 1 1v16q0 1-1 1H4q-1 0-1-1V4q0-1 1-1Zm5 0v18m6-18v18","filter":"M3 5h18M6 12h12M9 19h6","download":"M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4","more":"M4 12h.3m7.5 0h.4m7.5 0h.3","close":"M6 6l12 12M18 6 6 18","message":"M21 13a8 8 0 0 1-8 7h-1q-2 0-4-1l-5 2 1.5-5A9 9 0 1 1 21 13ZM8 10h8m-8 4h5","target":"M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0Zm-5 0h.1","briefcase":"M5 7h14q2 0 2 2v9q0 2-2 2H5q-2 0-2-2V9q0-2 2-2ZM9 7V5q0-2 2-2h2q2 0 2 2v2M3 11q9 5 18 0M12 12v3","doc":"M5 4q0-2 2-2h7l5 5v13q0 2-2 2H7q-2 0-2-2ZM14 2v6h5M8 12h8M8 16h6","info":"M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.2","plus":"M4 12h16M12 4v16","trend":"M3 17l6-6 4 4 8-9m-6 0h6v6","video":"M2 7q0-2 2-2h10q2 0 2 2v10q0 2-2 2H4q-2 0-2-2ZM16 10l6-4v12l-6-4","bell":"M4 17q2-3 2-7a6 6 0 0 1 12 0q0 4 2 7ZM10 20q2 2 4 0"};
+Object.assign(lineIcons,{
+ pie:'M11 2A10 10 0 1 0 22 13H11ZM15 2v7h7A10 10 0 0 0 15 2',
+ wallet:'M3 7h16a2 2 0 0 1 2 2v11H5a2 2 0 0 1-2-2V7a3 3 0 0 1 3-3h12v3M21 12h-6v4h6',
+ arrow:'M5 12h14m-6-6 6 6-6 6',left:'m14 5-7 7 7 7',menu:'M3 6h18M3 12h18M3 18h18',
+ help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 5 2q-2 1-2 3m0 3h.1',
+ ext:'M7 17 18 6M8 6h10v10',log:'M3 11a9 9 0 1 1 2 7M3 4v7h6m3-4v5l3 2',
+ teams:'M9 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8M2 20q1-6 7-6t7 6m0-15q6 3 0 6m2 4q4 1 4 5',
+ report:'M5 3h14v18H5zM9 16v-3m3 3V8m3 8v-5',
+ flag:'M5 22V3q4-2 8 0t7 0v10q-3 2-7 0t-8 0',
+ task:'M9 5H4v16h16V5h-5M9 3h6v4H9zM8 13l3 3 5-6',
+ lock:'M6 10h12a2 2 0 0 1 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2Zm1 0V7a5 5 0 0 1 10 0v3m-5 4v3',
+ layer:'M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5',down:'M5 9l7 7 7-7',cross:'M6 6l12 12M6 18 18 6',
+ message:'M4 19V6q0-2 2-2h12q2 0 2 2v9q0 2-2 2H8l-4 4Zm4-10h8m-8 4h5',pause:'M9 6v12M15 6v12',
+ box:'M3 7l9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10M8 5l9 5'
+});
+function I(k,size=18){return `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" fill="none"><path d="${lineIcons[k]||lineIcons.grid}"/></svg>`}
+const marks=["M3 26 14 5h5l11 21h-7l-6-13-5 8h7l2 5z","M16 2 30 26H2Zm0 11-4 8h8Z","M5 9l11-6 11 6v6l-11-6-11 6zm0 9 11-6 11 6v6l-11-6-11 6z","M4 4h9v9H4zm15 0h9v9h-9zM4 19h9v9H4zm15 0h9v9h-9z","M3 14q12-16 26-6L17 17l-2-5zm0 10 12-9 2 5 12-2Q17 34 3 24Z","M6 25V7h5l10 10V7h5v18h-5L11 15v10Z","M16 2l4 9 10 5-10 5-4 9-5-9-9-5 9-5Z","M16 3a13 13 0 1 0 13 13h-7a6 6 0 1 1-6-6Zm3 0v10h10Q28 5 19 3Z"];
+const palette=['#3931a7','#ee7734','#078b83','#27425b','#3870ee','#c75e73','#784ecf','#0083a3'];
+function logo(id,d=35){const i=(Number(id)-1)%8;return `<svg aria-hidden="true" width="${d}" height="${d}" viewBox="0 0 44 44"><rect rx="11" width="44" height="44" fill="${palette[i]}"/><path fill-rule="evenodd" transform="translate(6 6)" fill="white" d="${marks[i]}"/></svg>`}
+let en=false;
+const t=(a,b)=>en?b:a;
+const badge=(s,c='')=>`<span class="tag ${c}">${s}</span>`;
+const btn=(s,a,i='',kind='',ex='')=>`<button type="button" data-do="${esc(a)}" class="btn ${kind}" ${ex}>${i?I(i,16):''}${s}</button>`;
+const link=(s,a)=>`<button class="link" type="button" data-do="${esc(a)}">${s}</button>`;
+const iconBtn=(s,a,i)=>`<button type="button" data-do="${esc(a)}" title="${esc(s)}" aria-label="${esc(s)}" class="icon">${I(i,19)}</button>`;
+const rows=(heads,body)=>`<div class="scrolly"><table><thead><tr>${heads.map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>${body}</tbody></table></div>`;
+const row=(cs,a='')=>`<tr ${a?'data-do="'+esc(a)+'" tabindex="0"':''}>${cs.map(s=>`<td>${s}</td>`).join('')}</tr>`;
+const field=(label,name,value='',type='text',extra='required maxlength="80"')=>`<label class="field"><span>${label}</span><input type="${type}" name="${name}" value="${esc(value)}" ${extra}></label>`;
+const area=(label,name,v='',ex='maxlength="280"')=>`<label class="field"><span>${label}</span><textarea rows="3" name="${name}" ${ex}>${esc(v)}</textarea></label>`;
+const select=(name,opts,v='',extra='')=>`<select aria-label="${esc(name)}" name="${esc(name)}" ${extra}>${opts.map(x=>{const [k,s]=Array.isArray(x)?x:[x,x];return `<option value="${esc(k)}" ${String(k)===String(v)?'selected':''}>${esc(s)}</option>`}).join('')}</select>`;
+const pick=(label,name,options,v='',ex='')=>`<label class="field"><span>${label}</span>${select(name,options,v,ex)}</label>`;
+const stageName=i=>t(['待接手','跟进中','已约会议','已归档'],['Unassigned','In progress','Booked','Archived'])[i];
+const actStage=i=>badge(stageName(i),['orange','blue','green',''][i]);
+const phaseName=k=>({active:t('执行中','Active'),draft:t('待签约','Draft'),signed:t('待核款','Signed'),paid:t('待开通','Funded'),paused:t('已暂停','Paused'),review:t('待验收','In review'),closed:t('已验收','Completed')})[k];
+const phase=k=>badge(phaseName(k),({active:'green',signed:'orange',review:'orange',paid:'blue'})[k]||'');
+const planLabel=p=>plans[p.plan].name[+en];
+const project=p=>p.sample&&en?'North America expansion':esc(p.title);
+const firm=p=>p.sample&&en?'Stellane Robotics':esc(p.company);
+const details=arr=>`<dl>${arr.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;
+const empty=s=>`<div class="empty">${I('inbox',26)} ${s}</div>`;
+const header=(title,act='',hint='')=>`<div class="head"><div><h1>${title}</h1>${hint?`<p>${hint}</p>`:''}</div><div class="actions">${act}</div></div>`;
+const section=(ttl,content,action='',cls='')=>`<section class="card ${cls}"><div class="sec"><h2>${ttl}</h2>${action}</div>${content}</section>`;
+let onSubmit,tid;
+function say(msg,bad=false){let n=$('#toast');clearTimeout(tid);n.className=bad?'err':'';n.textContent=msg;n.hidden=false;tid=setTimeout(()=>n.hidden=true,bad?4400:2900)}
+function hide(){dlg.close();document.body.classList.remove('frozen');onSubmit=null}
+function panel(title,body,save='',handler=null,cls='',aux=''){
+ dlg.className=cls;document.body.classList.add('frozen');
+ dlg.innerHTML=`<form id="edit"><div class="dhead"><h2 id="dtitle">${title}</h2>${iconBtn(t('关闭','Close'),'close','cross')}</div><div class="inside">${body}<p id="problem" role="alert"></p></div>${save||aux?`<div class="dfoot">${aux}${save?`<button class="btn primary" type="submit">${save}</button>`:''}</div>`:''}</form>`;
+ onSubmit=handler;if(!dlg.open)dlg.showModal();$('.inside').scrollTop=0;
+}
+function confirmBox(title,body,save,handler){panel(title,`<p class="copy">${body}</p>`,save,handler,'small',btn(t('取消','Cancel'),'close'))}
+function fail(e){const s=e.message||String(e);if(dlg.open&&$('#problem'))$('#problem').textContent=s;else say(s,true)}
+dlg.addEventListener('cancel',e=>{e.preventDefault();hide()});
+dlg.addEventListener('click',e=>{if(e.target===dlg&&e.clientX<dlg.getBoundingClientRect().left)hide()});
+document.addEventListener('submit',async e=>{e.preventDefault();if(!onSubmit)return;const f=e.target;if(f.dataset.busy)return;f.dataset.busy='1';try{await onSubmit(Object.fromEntries(new FormData(f)))}catch(err){fail(err)}finally{delete f.dataset.busy}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('tr[data-do]'))e.target.click();if(e.key==='Escape')document.body.classList.remove('menu')});
+document.addEventListener('click',async e=>{
+ const el=e.target.closest('[data-do]');if(!el||el.disabled||el.dataset.busy)return;
+ const [a,b,c]=el.dataset.do.split(':');e.preventDefault();
+ if(a==='close')return hide();if(a==='menu')return document.body.classList.toggle('menu');
+ document.body.classList.remove('menu');el.dataset.busy='1';
+ try{await action(a,b,c,el)}catch(err){fail(err)}finally{delete el.dataset.busy}
+});
+function csv(title,items){
+ const src=items.map(r=>r.map(v=>{let s=String(v??'');if(/^\s*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}).join(',')).join('\r\n');
+ dlFile(title+'.csv','text/csv;charset=utf-8','\ufeff'+src);
+}
+function dlFile(name,mime,content){let u=URL.createObjectURL(new Blob([content],{type:mime}));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3000)}
+const line=(arr,w,h,mx)=>{let xy=arr.map((v,i)=>[+(w*i/Math.max(1,arr.length-1)).toFixed(1),+(h-(h-3)*v/mx).toFixed(1)]);return xy.length?'M'+xy[0]+xy.slice(1).map(([x,y],i)=>{const [a,b]=xy[i],d=(x-a)*.38;return ` C${a+d},${b} ${x-d},${y} ${x},${y}`}).join(''):''};
+function spark(arr,i,color){if(arr.length<2)return '';const path=line(arr,102,37,Math.max(...arr,1));return `<svg class="spark" viewBox="-1 0 105 40" aria-hidden="true"><defs><linearGradient id="gr${i}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${color}" stop-opacity=".26"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs><path d="${path}V38H0Z" fill="url(#gr${i})"/><path d="${path}" stroke="${color}" fill="none" stroke-width="2.1"/></svg>`}
+function metrics(items){
+ return `<div class="metrics">${items.map(([s,n,icon,caption,a,vals=[]],i)=>{const c=['#6254e8','#197ecb','#088674','#c47820'][i%4];return `<button class="card metric" style="--accent:${c}" type="button" data-do="${a}"><span>${I(icon,17)}${s}</span><strong>${n}</strong>${spark(vals,i,c)}<small>${caption}</small></button>`}).join('')}</div>`
+}
+const brand=`<div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#9284ff"/><stop offset="1" stop-color="#4e3af7"/></linearGradient></defs>
+<path d="M3 10.5Q3 7 6.4 8.6L20 16 34.1 6.3Q37 4.5 37 8V28.7Q37 30.9 35 32L27 36V20L19.7 25.4 12.6 21.2V35L4.9 30.7Q3 29.6 3 27.7Z" fill="url(#a)"/>
+<path d="M27 20L37 8V28.7Q37 30.9 35 32L27 36ZM3 10L12.6 21.2V35L4.9 30.7Q3 29.6 3 27.7Z" fill="#4b3ee2"/><path d="M20 16L34.1 6.3Q37 4.5 37 8L27 20 19.7 25.4Z" fill="#7469ff"/></svg>
+<b>Mailer</b><span>by VDI42</span></div>`;
+function shell(nav,sel,tenant,trail,actions,content,person,footer){
+ root.innerHTML=`<div class="veil" data-do="menu"></div><aside>${brand}${tenant}<nav>${nav.map(n=>typeof n==='string'?`<small>${n}</small>`:`<button data-do="nav:${n[0]}" class="${sel===n[0]?'sel':''}">${I(n[1])} ${n[2]}${n[3]?`<em>${n[3]}</em>`:''}</button>`).join('')}</nav><div class="tail">${footer}${person}</div></aside><div class="workspace"><header><div class="crumb">${iconBtn(t('菜单','Menu'),'menu','menu')}<span>${trail}</span></div><div class="actions">${actions}</div></header><main>${content}</main></div>`;
+}
+
+
+;
+let page='home',stage='all',pageNo=1,query='',period=18,scope='all',tour=-1,filterCountry='all',layout='table';
+const pId=p=>p.id;
+const personName=s=>en?({'林夏':'Xia Lin','陈宇':'Yu Chen'}[s]||esc(s)):esc(s);
+const cityName=s=>esc(en?(locations[s]||s):s);
+const pos=s=>esc(en?titles[s]||s:s);
+const cityInfo=l=>cityName(l.city)+' · '+(l.country==='美国'?t('美国','US'):l.country==='加拿大'?t('加拿大','CA'):esc(l.country));
+const reply=l=>esc(en?l.orig||l.reply:l.reply);
+const next=l=>esc(en?l.advice||l.next:l.next);
+const why=a=>esc(a.reason||t(['区域经销与本地售后网络','仓储机器人采购场景','自动化系统集成与技术对接'],['Distribution and local support','Warehouse equipment sourcing','Automation integration'])[a.match]);
+const roleState=b=>({pending:badge(t('待确认','For review'),'orange'),done:badge(t('已执行','Complete'),'green'),approved:badge(t('已确认','Approved'),'blue'),returned:badge(t('已退回','Revisions'),'red')})[b.state];
+const companyCell=(a,sub)=>`<span class="company">${logo(a.id)}<span><strong>${esc(a.co)}</strong><small>${sub}</small></span></span>`;
+const pct=(a,b)=>b?(100*a/b).toFixed(1)+'%':'—';
+function bar(label,value,goal,color='#6254e8',extra=''){
+ return `<div class="barrow"><div class="split"><span>${label}</span><b>${num(value)} <small>/ ${num(goal)}${extra}</small></b></div><div class="progress"><i style="width:${Math.min(100,goal?100*value/goal:0)}%;--bar:${color}"></i></div></div>`
+}
+function plane(){return `<svg class="air" viewBox="0 0 320 100" aria-hidden="true"><defs><linearGradient id="wing" x2=".7" y2="1"><stop stop-color="#ac9aff"/><stop offset="1" stop-color="#6754e9"/></linearGradient></defs><path d="M0 92C50 99 139 0 169 36S93 62 147 100Q189 122 239 60" fill="none" stroke="#9782f8" stroke-width="1.5" stroke-dasharray="5 5"/><g transform="translate(3 3) rotate(-8 244 50)"><path fill="#b7aaf9" opacity=".24" d="M175 65 292 32 257 97Z"/><path fill="#4935ca" d="m218 54 4 30 27-22 44-50Z"/><path fill="#9b8dfe" d="M174 40 293 12 218 55Z"/><path fill="#7965f1" d="m222 84 11-26 60-46-32 55Z"/><path fill="url(#wing)" d="M293 12 267 88 232 57Z"/><path d="m176 40 117-28-61 45 35 31" stroke="#fff" fill="none" stroke-opacity=".72" stroke-width="1.5"/></g><g fill="#8975f1"><path d="m178 8 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="299" cy="72" r="3"/><circle cx="64" cy="32" r="2.4"/></g></svg>`}
+function chartPanel(p){
+ const d=p.batches.filter(b=>b.state==='done').slice(-period);
+ if(!d.length)return section(t('触达趋势','Outreach trend'),empty(t('等待首批回执','Awaiting the first batch')));
+ const series=[d.map(b=>b.sent),d.map(b=>b.del)],max=Math.max(...series.flat(),1),step=Math.max(1,Math.ceil(max/4/5)*5),ceiling=step*4;
+ const w=600,h=180,ax=[...new Set(Array.from({length:Math.min(5,d.length)},(_,i)=>Math.round(i*(d.length-1)/(Math.min(5,d.length)-1||1))))];
+ const a=line(series[0],w,h,ceiling),b=line(series[1],w,h,ceiling);
+ const plot=`<div class="body"><div class="legend"><span><i style="background:#6354ee"></i>${t('发送成功','Sent')}</span><span><i style="background:#11ae91"></i>${t('确认送达','Delivered')}</span><span>${t('按批次 · 封','Emails per batch')}</span></div><div class="chart" id="plot">
+ <svg viewBox="0 0 600 180" preserveAspectRatio="none" aria-label="${t('发送及送达趋势','Sent and delivered')}" role="img"><defs><linearGradient id="pool" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8875ff" stop-opacity=".24"/><stop offset="1" stop-color="#8875ff" stop-opacity=".015"/></linearGradient></defs>
+ ${[0,45,90,135,180].map(y=>`<path d="M0 ${y}H600" stroke="#dfe2eb" stroke-dasharray="4 4"/>`).join('')}
+ <path d="${a}V180H0Z" fill="url(#pool)"/><path d="${a}" stroke="#6253e5" stroke-width="2.6" fill="none" vector-effect="non-scaling-stroke"/><path d="${b}" stroke="#10aa8e" stroke-width="2" stroke-dasharray="5 4" fill="none" vector-effect="non-scaling-stroke"/>
+ ${series.map((v,i)=>`<circle cx="${d.length===1?0:600}" cy="${180-v.at(-1)*177/ceiling}" r="4" stroke="white" stroke-width="1.5" fill="${i?'#10aa8e':'#6253e5'}"/>`).join('')}<path id="cursor" visibility="hidden" stroke="#8d83d0" stroke-dasharray="3 3"/></svg>
+ ${[0,1,2,3,4].map(i=>`<span class="yt" style="bottom:${i*25}%">${i*step}</span>`).join('')}
+ ${ax.map(i=>`<span class="xt ${i===d.length-1?'end':''}" style="left:${i*100/(d.length-1||1)}%">${d[i].day.slice(5).replace('-','/')}</span>`).join('')}<div class="tip" hidden></div></div></div>`;
+ return section(t('触达趋势','Outreach trend'),plot,`<div class="interval">${[7,18].map(v=>`<button data-do="period:${v}" class="${period===v?'sel':''}">${v===7?t('近 7 批','Last 7'):t('近 18 批','Last 18')}</button>`).join('')}</div>`)
+}
+function chartBind(){
+ const el=$('#plot');if(!el)return;
+ const d=P.batches.filter(b=>b.state==='done').slice(-period),tip=$('.tip'),cross=$('#cursor');
+ el.onpointermove=e=>{let r=el.getBoundingClientRect(),i=Math.min(d.length-1,Math.max(0,Math.round((e.clientX-r.left)/r.width*(d.length-1)))),q=d[i],x=i/(d.length-1||1);
+ cross.setAttribute('d',`M${600*x} 0v180`);cross.setAttribute('visibility','visible');
+ tip.innerHTML=`<b>${q.day} · B${pad(q.id)}</b><br>${t('发送','Sent')} ${num(q.sent)} · ${t('送达','Delivered')} ${num(q.del)}<br>${t('真人回复','Replies')} ${num(q.replies)}`;tip.hidden=false;tip.style.left=Math.max(0,Math.min(r.width-tip.offsetWidth,x*r.width+10))+'px'};
+ el.onpointerleave=()=>{tip.hidden=true;cross.setAttribute('visibility','hidden')}
+}
+function cNav(p,s){return [t('项目','PROJECT'),['home','grid',t('项目总览','Overview')],['targets','building',t('目标企业','Companies')],['batches','send',t('邮件执行','Campaigns'),p.batches.filter(b=>b.state==='pending').length],['leads','inbox',t('商机跟进','Opportunities'),s.pending],['report','chart',t('效果报告','Reports')],t('服务','SERVICE'),['order','wallet',t('订单与验收','Order & review')],['support','message',t('服务沟通','Support'),p.tickets.filter(a=>a.status==='open').length]]}
+function home(p,s){
+ const dateLabel=p.sample?t('2027.01.01 – 01.30　·　第 18 / 30 天','Jan 1 – 30, 2027　·　Day 18 / 30'):p.start+' – '+p.end;
+ const plan=plans[p.plan],ds=p.batches.filter(x=>x.state==='done'),q=p.batches.find(b=>b.state==='pending');
+ const n=ds.slice(-12);
+ const call=s.pending?[t(`有 ${s.pending} 个商机等待你接手`,`${s.pending} opportunit${s.pending===1?'y':'ies'} awaiting handoff`),t('查看买家原始回复，分配给销售同事。自动跟进已暂停。','Review buyer replies and assign your team. Follow-ups are paused.'),t('处理商机','Review leads'),'pending']:q?[t('有一批邮件需要你确认','A campaign is ready for review'),t('核对目标地区和邮件正文后确认。','Review the audience and email copy.'),t('查看邮件','View draft'),'batch:'+q.id]:[t('所有待办已处理','You’re all caught up'),t('查看已接手商机或项目报告。','Review your pipeline and results.'),t('查看商机','Pipeline'),'nav:leads'];
+ return header(project(p)+' '+phase(p.phase),btn(t('查看报告','View report'),'nav:report','report')+btn(t('项目详情','Project details'),'nav:order','layer'),dateLabel)
+ +`<div class="banner"><div><h2>${call[0]}</h2><p>${call[1]}</p></div>${plane()}${btn(call[2],call[3],'inbox','primary')}</div>`
+ +metrics([[t('目标企业','Companies'),num(s.companies),'building',t('计划 ','Goal ')+num(plan.goal),'nav:targets',n.map(b=>b.size)],[t('确认送达','Delivered'),num(s.del),'mail',t('送达率 ','Delivery ')+pct(s.del,s.sent),'nav:batches',n.map(b=>b.del)],[t('真人回复','Human replies'),num(s.replies),'message',t('占送达 ','Per delivered ')+pct(s.replies,s.del),'receipt',n.map(b=>b.replies)],[t('有效商机','Opportunities'),num(s.opp),'pie',t('已约会议 ','Meetings ')+s.meet,'nav:leads',n.map(b=>p.leads.filter(l=>l.batch===b.id).length)]])
+ +`<div class="grid">${chartPanel(p)}${section(t('项目进度','Project progress'),`<div class="body">${bar(t('合格企业','Qualified companies'),s.companies,plan.goal)}${bar(t('邮件额度','Emails used'),s.sent,plan.limit,'#1990dd')}${bar(t('商机交接','Leads assigned'),s.worked,s.opp,'#12ac91')}<button data-do="${q?'batch:'+q.id:'receipt'}" class="entry"><div>${q?t(`第 ${q.id} 批文案待确认`,`Review batch ${q.id}`):t('查看回执明细','Delivery details')}</div>${I('right',16)}</button></div>`,link(t('全部批次','All batches'),'nav:batches'))}</div>`
+ +section(t('最新商机','Latest opportunities'),leadRows(p.leads.slice(0,5),true),link(t('查看全部','View all'),'nav:leads'),'thin')
+}
+function leadRows(ls,short=false){
+ const hd=[t('公司 / 联系人','Company / contact'),t('买家回复','Buyer reply'),t('状态','Stage'),t('负责人','Owner'),t('操作','Action')];
+ return ls.length?rows(hd,ls.map(l=>row([companyCell(l,esc(l.name)+' · '+cityName(l.city)),`<span class="clip">${reply(l)}</span>`,actStage(l.stage),personName(l.owner)||'—',link(l.stage===0?t('查看并接手','Review'):t('查看详情','Details'),'lead:'+l.id)],'lead:'+l.id)).join('')):empty(t('暂无匹配的商机','No matching opportunities'))
+}
+function search(label){return `<input id="q" type="search" maxlength="100" placeholder="${label}" aria-label="${label}" value="${esc(query)}">`}
+function leadsMatch(p){return p.leads.filter(l=>(stage==='all'||l.stage===+stage)&&[l.co,l.name,l.city,cityName(l.city),l.owner,l.reply,l.orig].join(' ').toLowerCase().includes(query.trim().toLowerCase()))}
+function pipeline(p){
+ return header(t('商机跟进','Opportunities'),btn(t('导出商机','Export CSV'),'csv:leads','download'),t('有回复即暂停自动跟进，接手后由你的团队推进。','Automated follow-ups stop on reply. Your team takes it from here.'))+
+ `<section class="card"><div class="tabs">${['all',0,1,2,3].map(v=>`<button class="${String(stage)===String(v)?'sel':''}" data-do="stage:${v}">${v==='all'?t('全部','All'):stageName(v)}<em>${v==='all'?p.leads.length:p.leads.filter(l=>l.stage===v).length}</em></button>`).join('')}</div><div class="tools">${search(t('搜索公司、联系人或回复','Search company, contact or reply'))}<div class="interval">${['table','board'].map((k,i)=>`<button data-do="layout:${k}" class="${layout===k?'sel':''}">${I(i?'columns':'list',16)} ${i?t('看板','Board'):t('列表','List')}</button>`).join('')}</div></div><div id="results">${resultRows(p)}</div></section>`
+}
+function matched(p){return p.audience.filter(a=>[a.co,a.city,a.country,cityName(a.city),a.email].join(' ').toLowerCase().includes(query.trim().toLowerCase())&&(filterCountry==='all'||filterCountry===a.country)&&(scope==='all'||(scope==='blocked'?p.excluded.includes(a.id):p.leads.some(l=>l.id===a.id))))}
+function resultRows(p){
+ if(page==='leads'){
+ const ls=leadsMatch(p);
+ return layout==='table'?leadRows(ls):`<div class="board">${(stage==='all'?[0,1,2,3]:[+stage]).map(i=>`<div class="lane"><div class="split">${actStage(i)}<small>${ls.filter(l=>l.stage===i).length}</small></div>${ls.filter(l=>l.stage===i).map(l=>`<button data-do="lead:${l.id}">${companyCell(l,esc(l.name))}<p>${reply(l)}</p><small>${personName(l.owner)||t('待分配','Unassigned')} · ${l.day.slice(5)}</small></button>`).join('')}</div>`).join('')}</div>`;
+ }
+ const as=matched(p),n=Math.max(1,Math.ceil(as.length/15));pageNo=Math.min(pageNo,n);
+ return (as.length?rows([t('企业 / 职务','Company / role'),t('地区','Location'),t('匹配依据','Match'),t('批次','Batch'),t('当前状态','Status'),t('操作','Action')],as.slice((pageNo-1)*15,pageNo*15).map(a=>{const l=p.leads.find(l=>l.id===a.id);return row([companyCell(a,pos(a.role)),cityInfo(a),why(a),'B'+pad(a.batch),l?actStage(l.stage):p.excluded.includes(a.id)?badge(t('已排除','Excluded')):badge(t('已触达','Contacted'),'blue'),link(t('查看','View'),'target:'+a.id)],'target:'+a.id)}).join('')):empty(t('没有匹配的企业','No matching companies')))+`<div class="split pager"><small>${t('符合条件 ','Matching ')}${num(as.length)}</small><div class="inline">${btn(t('上一页','Prev'),'p:-1','','compact',pageNo===1?'disabled':'')}<small>${pageNo} / ${n}</small>${btn(t('下一页','Next'),'p:1','','compact',pageNo>=n?'disabled':'')}</div></div>`
+}
+function targets(p){
+ return header(t('目标企业','Companies'),btn(t('导出当前筛选','Export filtered'),'csv:targets','download'),t('点击公司查看入选原因，或排除不应继续联系的企业。','Open a company to see the match or exclude it from future outreach.'))+`<section class="card"><div class="tools" style="padding-top:18px">${search(t('搜索名称、城市或邮箱','Search company, city or email'))}${select('country',[['all',t('全部地区','All regions')],...[...new Set(p.audience.map(a=>a.country))].map(k=>[k,k==='美国'?t(k,'United States'):k==='加拿大'?t(k,'Canada'):k])],filterCountry)}${select('scope',[['all',t('全部企业','All companies')],['lead',t('有商机','With opportunity')],['blocked',t('已排除','Excluded')]],scope)}</div><div id="results">${resultRows(p)}</div></section>`
+}
+function batches(p,s){
+ const q=p.batches.find(b=>b.state==='pending');
+ return header(t('邮件执行','Campaigns'),btn(t('回执明细','Delivery details'),'receipt','mail'),t('每一批都能查看文案和执行结果。','Review each message and its delivery results.'))+
+ (q?`<div class="banner"><div><h2>${t(`第 ${q.id} 批 · 等待确认`,`Batch ${q.id} · Review required`)}</h2><p>${esc(q.subject)}</p></div>${btn(t('审核文案','Review draft'),'batch:'+q.id,'task','primary')}</div>`:'')+
+ section(t('执行记录','Batch history'),p.batches.length?rows([t('批次','Batch'),t('日期','Date'),t('企业','Companies'),t('已发送','Sent'),t('送达','Delivered'),t('退信','Bounced'),t('待核实','Pending'),t('真人回复','Replies'),t('状态','Status'),t('操作','Action')],[...p.batches].reverse().map(b=>row(['B'+pad(b.id),b.day,b.size,...[b.sent,b.del,b.failed,b.sent-b.del-b.failed,b.replies].map(n=>b.state==='done'?num(n):'—'),roleState(b),link(t('查看','View'),'batch:'+b.id)],'batch:'+b.id)).join('')):empty(t('暂无批次','No batches yet')),btn(t('导出记录','Export'),'csv:batches','download','compact'))
+}
+
+
+;
+function receiptInfo(s){return details([[t('已发送','Sent'),num(s.sent)],[t('确认送达','Delivered'),num(s.del)],[t('退信','Bounced'),num(s.failed)],[t('等待回执','Unconfirmed'),num(s.unknown)],[t('真人回复','Human replies'),num(s.replies)],[t('有效商机','Opportunities'),s.opp],[t('已约会议','Meetings booked'),s.meet]])+`<p class="note">${t('送达、退信及待核实合计为已发送数。回复按真人消息计数，自动回复与退信均不计入。','Sent = delivered + bounced + unconfirmed. Human replies exclude automated responses and bounces.')}</p>`}
+function reports(p,s){
+ const plan=plans[p.plan],latest=p.batches.filter(b=>b.state==='done').at(-1);
+ return header(t('项目效果报告','Performance report'),btn(t('下载数据','CSV'),'csv:report','download')+btn(t('打印 / 存为 PDF','Print / Save PDF'),'print','doc','primary'),firm(p)+'　·　'+project(p)+'　·　'+p.start+' – '+p.end)
+ +`<div class="grid half">${section(t('交付进度','Delivery progress'),`<div class="body">${bar(t('合格企业','Qualified companies'),s.companies,plan.goal)}${bar(t('邮件额度','Emails used'),s.sent,plan.limit,'#2285d7')}${bar(t('已分配商机','Assigned opportunities'),s.worked,s.opp,'#15977e')}${details([[t('截至批次','Through batch'),latest?'B'+pad(latest.id)+' · '+latest.day:'—'],[t('送达率','Delivery rate'),pct(s.del,s.sent)],[t('回复数 / 送达数','Replies / delivered'),pct(s.replies,s.del)],[t('商机数 / 真人回复数','Opportunities / human replies'),pct(s.opp,s.replies)]])}</div>`)}
+ ${section(t('回执核对','Reconciliation'),`<div class="body">${receiptInfo(s)}</div>`)}</div>`
+ +section(t('下一步行动','Recommended actions'),`<div class="body vstack">${p.batches.some(b=>b.state==='pending')?`<p>${t('先确认下一批邮件文案，','Review the next campaign. ')}${link(t('去审核','Open campaigns'),'nav:batches')}</p>`:''}<p>${t(`还有 ${s.pending} 个商机待分配，已排除 ${s.blocked} 家企业的后续跟进。`,`${s.pending} opportunities need an owner. ${s.blocked} companies are excluded from follow-ups.`)}</p>${p.leads.filter(l=>l.stage===0).slice(0,5).map(l=>`<div class="split">${link(esc(l.co),'lead:'+l.id)}<p>${next(l)}</p></div>`).join('')}</div>`)
+ +section(t('服务与费用','Plan & fees'),`<div class="body">${costDetails(p)}</div>`)
+}
+function costDetails(p){
+ const f=fee(p);return details([[t('套餐','Plan'),planLabel(p)],[t('基础费用','Base fee'),usd(plans[p.plan].amount)],...(p.plan==='quarter'?[[t('已核实效果费 / 上限','Verified fees / cap'),usd(f.net)+' / '+usd(p.cap)]]:[]),[t('已核款','Confirmed paid'),usd(p.paid)],[t('待结算','Outstanding'),usd(f.due)]])
+ +`<p class="note">${p.plan==='quarter'?t('同一企业仅按确认后的最高等级结算，升级补差，按月核对、季末结算，总额受约定上限约束。','Only the highest verified tier per company counts. Upgrades are billed at the difference. Reviewed monthly and settled quarterly within the cap.'):t('试点为固定费用，无效果费。发送量为额度上限，回复、会议和成交按实际情况统计。','Fixed pilot fee without outcome fees. Send volume is a cap. Replies, meetings and sales are not guaranteed.')}</p>`
+}
+function order(p,s){
+ const f=fee(p),awaiting=p.phase==='review'&&!p.tickets.some(tk=>tk.status==='open')&&!s.pending;
+ return header(t('订单与验收','Order & review'),btn(t('联系项目组','Contact team'),'supportNow','message')+btn(t('查看报告','Report'),'nav:report','report'),p.id+'　·　'+firm(p))+
+ `<div class="grid half">${section(t('服务订单','Service order'),`<div class="body">${details([[t('项目','Project'),project(p)],[t('服务状态','Status'),phase(p.phase)],[t('执行周期','Service dates'),p.start+' – '+p.end],[t('目标市场','Audience'),p.sample&&en?'US & Canada · Warehouse automation':esc(p.market)],[t('服务联系人','Service lead'),esc(p.owner)],[t('销售成员','Sales team'),p.team.map(personName).join(', ')]])}${bar(t('合格企业','Companies'),s.companies,plans[p.plan].goal)}${bar(t('发送额度','Send allowance'),s.sent,plans[p.plan].limit,'#258be2')}</div>`)}
+ ${section(t('费用摘要 · 美元','Fee summary · USD'),`<div class="body">${costDetails(p)}${p.ledger.map(v=>`<div class="line"><small>${v.date} · ${esc(v.ref)}</small><b>${usd(v.amount)}</b></div>`).join('')}</div>`)}</div>`+
+ (p.plan==='quarter'?section(t('已核实效果费明细','Verified outcome fees'),f.rows.length?rows([t('企业','Company'),t('证据','Evidence'),t('等级','Tier'),t('金额（封顶前）','Before cap')],f.rows.map(l=>row([esc(l.co),esc(l.proof),'P'+l.tier,usd(rates[l.tier])])).join('')):empty(t('暂无可结算记录','No fees accrued'))):'')
+ +section(t('交付验收','Acceptance'),`<div class="body"><p>${p.accepted?t('已完成验收，报告可继续查阅。','Accepted. Your report is available.'):awaiting?t('请核对交付内容。如有问题，请先联系项目组。','Review all deliverables or contact us before accepting.'):t('项目组提请验收且待办商机与服务请求处理完毕后可确认。','Available after submission for review, with no open tickets or unassigned opportunities.')}</p></div>`,awaiting?btn(t('确认验收','Accept project'),'accept','task','primary'):'')
+}
+const noteEmpty=()=>t('尚无服务请求','No requests yet');
+function support(p){return header(t('服务沟通','Support'),btn(t('提交需求','New request'),'supportNow','plus','primary'),t('调整客群、文案、排除范围或对交付提出疑问。','Request changes to targeting, copy or exclusions.'))+
+ section(t('请求记录','Requests'),`<div class="body">${p.tickets.length?p.tickets.map(x=>`<div class="entry"><div><small>#${pad(x.id)}　·　${esc(x.at.slice(0,10))}</small><p class="copy">${esc(x.body)}</p>${x.response?`<div class="note">${esc(x.response)}</div>`:''}</div>${x.status==='open'?badge(t('待处理','Pending'),'orange'):badge(t('已回复','Answered'),'green')}</div>`).join(''):empty(noteEmpty())}</div>`)}
+const customerPages={home,targets,batches,leads:pipeline,report:reports,order,support};
+function guidePanel(){
+ if(tour<0)return '';
+ const arr=t(['先看项目进度，确认已交付的企业数量和邮件送达情况。','点开任意企业，可以查看入选理由、联系人职务和排除状态。','查看第 19 批邮件，确认或退回修改。演示不会发送邮件。','点开一条买家回复，选择销售负责人并接手。','查看报告，可以保存为 PDF 或导出数据。'],['See where your project stands and how many emails arrived.','Open a company to review fit, role and exclusions.','Inspect batch 19. Approve it or request changes. No emails go out.','Open a reply, choose an owner and accept the handoff.','Save a PDF or export the results.']);
+ return `<div class="guide"><div><b>${tour+1} / 5</b>${arr[tour]}</div><div class="actions">${tour?link(t('上一步','Back'),'walk:-1'):''}${btn(tour===4?t('完成','Finish'):t('下一步','Next'),'walk:1','','compact')}${iconBtn(t('结束','End tour'),'exit','cross')}</div></div>`
+}
+function renderClient(){
+ const p=P,s=stats(p),nav=cNav(p,s);
+ const tr=`<i>${t('客户工作台','Workspace')}</i>${I('right',14)}${nav.find(n=>n[0]===page)[2]}`;
+ const label=demoMode?t('模拟项目','Demo'):isPreview?t('客户预览','Preview'):t('客户工作台','Client');
+ const actions=(isPreview?btn(t('返回后台','Back'),'backAdmin','left','compact'):'')+badge(label,'purple')+
+ btn(t('EN','中文'),'lang','globe','compact')+ (demoMode?btn(t('体验导览','Tour'),'start','play','compact soft'):'')+iconBtn(t('通知','Notices'),'bell','bell');
+ document.documentElement.lang=en?'en':'zh-CN';document.title=(demoMode?'Mailer Demo · ':'Mailer · ')+ (en&&p.sample?'Stellane Robotics':p.company);
+ document.body.classList.toggle('hasNotice',!!(s.pending+p.batches.filter(b=>b.state==='pending').length));
+ shell(nav,page,`<button class="tenant" data-do="nav:order">${logo(1,30)}<span><strong>${firm(p)}</strong><small>${planLabel(p)}</small></span>${I('right',15)}</button>`,tr,actions,
+ guidePanel()+customerPages[page](p,s)+`<p class="footnote">${demoMode?t('模拟数据仅供体验，操作保存在当前标签页，不会发信、扣款或提交真实请求。','Illustrative data only. Changes stay in this tab. No emails, charges or real submissions.'):t('验收环境 · 不发送邮件、不发起扣款','Test environment · No live emails or charges')}　${demoMode?link(t('重置演示','Reset demo'),'reset'):''}</p>`,
+ `<div class="profile"><div class="avatar">${esc((p.executive||p.company).slice(0,2).toUpperCase())}</div><span><strong>${esc(p.executive||p.company)}</strong><small>${t('业务负责人','Project lead')}</small></span></div>`,
+ (demoMode?btn(t('重置演示','Reset demo'),'reset','refresh','ghost'):'')+btn(t('指标说明','Metric guide'),'receipt','help','ghost'));
+ chartBind();
+ if($('#q'))$('#q').oninput=e=>{query=e.target.value;pageNo=1;$('#results').innerHTML=resultRows(p)};
+ if(page==='targets'){$('[name=country]').onchange=e=>{filterCountry=e.target.value;pageNo=1;$('#results').innerHTML=resultRows(p)};$('[name=scope]').onchange=e=>{scope=e.target.value;pageNo=1;$('#results').innerHTML=resultRows(p)}}
+}
+function leadPanel(id){
+ const l=P.leads.find(x=>x.id===+id);if(!l)return;
+ const rec=P.audience.find(a=>a.id===l.id);
+ const person=`<div class="split">${companyCell(l,cityInfo(l))}${actStage(l.stage)}</div>
+ <div class="msg"><h3>${esc(l.name)} · ${pos(l.role)}</h3><small>${esc(rec?.email||'')}<br>${esc(l.day)} · ${t('买家回复','Buyer reply')} · B${pad(l.batch)}</small><p class="copy" lang="en">${esc(l.orig||l.reply)}</p>${!en&&l.orig&&l.orig!==l.reply?`<p class="note" style="margin-top:12px">${esc(l.reply)}</p>`:''}</div>
+ <div><h3>${t('建议下一步','Suggested action')}</h3><p class="copy" style="margin-top:6px">${next(l)}</p></div>
+ <div class="note ok">${I('pause',15)} ${t('已暂停自动跟进，避免与销售重复联系。','Follow-ups paused to avoid duplicate outreach.')}</div>`;
+ const pickOwner=pick(t('销售负责人','Assign to'),'who',P.team.map(x=>[x,personName(x)]),l.owner||P.team[0]);
+ const note=area(t('跟进备注','Follow-up notes'),'note',l.note);
+ if(l.stage===0||l.stage===1){
+  panel(t('商机详情','Opportunity'),person+pickOwner+note,l.stage===0?t('确认接手','Accept handoff'):t('保存跟进','Save update'),f=>clientSave({type:'take',id:l.id,...f},t('已保存，自动跟进保持暂停','Handoff saved. Follow-ups remain paused.')),'',link(t('归档','Archive'),'archive:'+id)+(l.stage===1?btn(t('登记会议','Log meeting'),'schedule:'+id,'calendar'):''));
+ }else panel(t('商机详情','Opportunity'),person+details([[t('负责人','Owner'),personName(l.owner)||'—'],[t('会议时间 · 新加坡','Meeting · SGT'),esc(l.meeting)||'—'],[t('备注','Notes'),esc(l.note)||'—']]),'',
+ null,'',l.stage===2?btn(t('归档','Archive'),'archive:'+id)+btn(t('记录跟进','Add note'),'addnote:'+id,'doc','primary'):btn(t('恢复商机','Reopen'),'reopen:'+id,'refresh','primary'));
+}
+function batchPanel(id){
+ const b=P.batches.find(x=>x.id===+id),can=b.state==='pending'&&P.phase==='active';
+ const head=details([[t('日期','Date'),b.day],[t('状态','Status'),roleState(b)],[t('企业数','Companies'),num(b.size)],...(b.state==='done'?[[t('已发送','Sent'),num(b.sent)],[t('确认送达','Delivered'),num(b.del)],[t('退信 / 待核','Bounced / pending'),num(b.failed)+' / '+num(b.sent-b.del-b.failed)],[t('真人回复','Human replies'),num(b.replies)]]:[])]);
+ panel(t('邮件批次','Campaign')+' B'+pad(b.id),head+`<div class="msg"><h3>${esc(b.subject)}</h3><p class="copy">${esc(b.copy)}</p></div>`+(b.comment?`<p class="note">${esc(b.comment)}</p>`:'')+(can?`<p class="note">${t('确认仅代表同意当前文案，不会自动发送。','Approval records consent for this draft only. No mail will be sent.')}</p>`:''),can?t('确认文案','Approve draft'):'',can?()=>clientSave({type:'approve',id:b.id},t('文案已确认，未发送邮件','Copy approved. No email sent.')):null,'',can?btn(t('退回修改','Request changes'),'return:'+id):'')
+}
+function goClient(k,st='all'){
+ if(dlg.open)hide();page=k;query='';stage=st;scope=filterCountry='all';pageNo=1;renderClient();window.scrollTo(0,0)
+}
+function exportData(k){
+ const s=stats(P);let data;
+ if(k==='leads')data=[t(['企业','联系人','原始回复','阶段','负责人','会议时间 SGT','备注'],['Company','Contact','Reply','Stage','Owner','Meeting SGT','Notes']),...leadsMatch(P).map(l=>[l.co,l.name,l.orig||l.reply,stageName(l.stage),l.owner,l.meeting,l.note])];
+ if(k==='targets')data=[t(['企业','商务邮箱','职务','国家','城市','排除'],['Company','Work email','Title','Country','City','Excluded']),...matched(P).map(l=>[l.co,l.email,en?titles[l.role]||l.role:l.role,en?({'美国':'US','加拿大':'CA'}[l.country]||l.country):l.country,en?locations[l.city]||l.city:l.city,P.excluded.includes(l.id)?'Y':'N'])];
+ if(k==='batches')data=[t(['批次','日期','状态','目标企业','发送','送达','退信','待核','真人回复'],['Batch','Date','Status','Companies','Sent','Delivered','Bounced','Pending','Replies']),...P.batches.map(b=>[b.id,b.day,b.state,b.size,...(b.state==='done'?[b.sent,b.del,b.failed,b.sent-b.del-b.failed,b.replies]:Array(5).fill('—'))])];
+ if(k==='report')data=[['Project','Companies','Sent','Delivered','Bounced','Unconfirmed','Human replies','Opportunities','Meetings','Assigned'],[P.id,s.companies,s.sent,s.del,s.failed,s.unknown,s.replies,s.opp,s.meet,s.worked]];
+ csv((demoMode?'DEMO-':'')+P.id+'-'+k,data);say(t('已生成 CSV','CSV generated'))
+}
+async function clientAction(a,b,c){
+ const x=+b;
+ switch(a){
+ case 'nav':tour=-1;return goClient(b);
+ case 'period':period=x;return renderClient();
+ case 'lang':en=!en;return renderClient();
+ case 'print':return window.print();
+ case 'start':tour=0;return goClient('home');
+ case 'walk':tour+=x;if(tour>4)tour=-1;return goClient(['home','targets','batches','leads','report'][tour]||'home');
+ case 'exit':tour=-1;return renderClient();
+ case 'csv':return exportData(b);
+ case 'pending':return goClient('leads','0');
+ case 'stage':stage=b;return renderClient();
+ case 'p':pageNo+=x;$('#results').innerHTML=resultRows(P);$('.tools').scrollIntoView({block:'start'});return;
+ case 'layout':layout=b;return renderClient();
+ case 'lead':return leadPanel(x);
+ case 'schedule':return panel(t('登记已约会议','Record a booked meeting'),field(t('会议时间（新加坡时间）','Time (Singapore)'),'when','','datetime-local',`required min="${P.start}T00:00"`)+area(t('会议备注','Notes'),'note',P.leads.find(l=>l.id===x).note)+`<p>${t('仅记录买家已确认的会议信息，不发邀请，不触发计费。','Log confirmed meetings only. No invitation or charge is generated.')}</p>`,t('保存会议','Save meeting'),v=>clientSave({type:'meeting',id:x,...v}),'small',btn(t('返回','Back'),'lead:'+x));
+ case 'addnote':case 'archive':return panel(a==='archive'?t('归档商机','Archive'):t('记录跟进','Add note'),area(t('备注 / 原因','Notes / reason'),'note',P.leads.find(l=>l.id===x).note,'maxlength="280" required'),t('确认','Confirm'),v=>clientSave({type:a==='archive'?'close':'note',id:x,...v}),'small');
+ case 'reopen':return clientSave({type:'reopen',id:x});
+ case 'batch':return batchPanel(x);
+ case 'return':return panel(t('退回文案','Request changes'),area(t('修改意见','Instructions'),'comment','','required maxlength="300"'),t('确认退回','Return draft'),v=>clientSave({type:'return',id:x,...v}),'small');
+ case 'receipt':return panel(t('数据口径与回执','Metrics & receipts'),receiptInfo(stats(P))+`<p class="copy">${t('合格企业按项目去重，排除后续联系不改变历史。商机按企业统计，接手代表分配了负责人，已约会议需要单独记录。','Companies are deduplicated per project. Exclusion affects future outreach only. Assignment and meeting confirmation are tracked separately.')}</p>`);
+ case 'target':{
+ const rec=P.audience.find(k=>k.id===x),l=P.leads.find(q=>q.id===x),ex=P.excluded.includes(x);
+ return panel(t('企业档案','Company details'),companyCell(rec,cityInfo(rec))+details([[t('职务','Title'),pos(rec.role)],[t('商务邮箱','Work email'),esc(rec.email)],[t('批次','Batch'),'B'+pad(rec.batch)],[t('匹配原因','Match'),why(rec)],[t('状态','Stage'),l?actStage(l.stage):ex?t('已排除','Excluded'):t('已触达','Contacted')]])+`<p class="note">${l?t('收到回复后，已暂停该企业的自动跟进。','Follow-ups stopped when the buyer replied.'):t('排除仅影响后续联系，历史记录不会改变。','Exclusions only affect future outreach.')}</p>`,'',null,'',btn(t('追溯邮件','View campaign'),'batch:'+rec.batch)+ (l?btn(t('查看商机','Opportunity'),'lead:'+x,'inbox','primary'):btn(ex?t('撤销排除','Undo exclusion'):t('排除后续联系','Exclude company'),'exclude:'+x,'','soft')))}
+ case 'exclude':return clientSave({type:'exclude',id:x});
+ case 'supportNow':return panel(t('提交服务需求','New request'),area(t('需求或修改建议','Your request'),'body','','required maxlength="360"')+`<p>${demoMode?t('仅作演示，不会发给真实团队。请勿填写敏感信息。','Demo only. This stays in this tab. Do not include sensitive information.'):t('将在项目内记录这条请求。','This request will be recorded on your project.')}</p>`,t('保存请求','Save request'),v=>clientSave({type:'ticket',...v}),'small');
+ case 'accept':return confirmBox(t('项目验收','Acceptance'),t('确认当前项目的交付结果？确认后项目转为只读。','Accept this project? The project becomes read-only.'),t('确认验收','Accept'),()=>clientSave({type:'accept'}));
+ case 'bell':return panel(t('项目通知','Notifications'),`<div>${P.batches.filter(v=>v.state==='pending').map(v=>`<button class="entry" data-do="batch:${v.id}"><div>B${pad(v.id)} · ${t('邮件待审核','Review email')}<small>${esc(v.subject)}</small></div>${I('right')}</button>`).join('')}${P.leads.filter(l=>!l.stage).map(l=>`<button class="entry" data-do="lead:${l.id}">${companyCell(l,t('有新的买家回复','New reply'))}${I('right')}</button>`).join('')}${stats(P).pending||P.batches.some(b=>b.state==='pending')?'':empty(t('已处理全部待办','All caught up'))}</div>`);
+ }
+}
+
+
+;
+const demoMode=true,isPreview=false,sessionKey='mailer_demo_preview_2027_v2';
+let P=sample();
+try{const draft=sessionStorage.getItem(sessionKey);if(draft)for(const a of JSON.parse(draft))clientChange(P,a)}catch{P=sample()}
+en=location.hash==='#en'||new URLSearchParams(location.search).get('lang')==='en';
+function clientSave(a,m){
+ clientChange(P,a);let ok=true;
+ try{const edits=JSON.parse(sessionStorage.getItem(sessionKey)||'[]');edits.push(a);sessionStorage.setItem(sessionKey,JSON.stringify(edits))}catch{ok=false}
+ hide();if(stage==='0'&&a.type==='take'&&!stats(P).pending)stage='all';
+ renderClient();say(ok?m||t('演示已更新','Demo updated'):t('仅在当前页面显示，刷新将重置。','Temporary change. Refresh will reset it.'))
+}
+function action(a,b,c){
+ if(a==='reset')return confirmBox(t('重置演示','Reset demo'),t('恢复初始进度、商机分配和文案状态。','Restore the original pipeline, drafts and assignments.'),t('重置','Reset'),()=>{P=sample();try{sessionStorage.removeItem(sessionKey)}catch{}tour=-1;layout='table';period=18;goClient('home');say(t('已恢复初始演示','Demo reset'))});
+ return clientAction(a,b,c)
+}
+renderClient();
+
+
+})();</script></body></html>
